@@ -1,0 +1,33 @@
+# contoh.jws
+# Conto program JawaLang - basa Jawa Semarangan
+
+tulis "Sugeng rawuh ning JawaLang!"
+
+gawe umur = 25
+gawe jeneng = "Budi"
+
+tulis jeneng
+tulis umur
+
+yen umur >= 18 mangkene
+    tulis "Wis cukup umur"
+liyane
+    tulis "Durung cukup umur"
+wis
+
+gawe total = 0
+kanggo i = 1 tekan 5 mangkene
+    total = total + i
+    tulis total
+wis
+
+gawe cacah = 0
+nalika cacah < 3 mangkene
+    tulis "Lagi ngitung:"
+    tulis cacah
+    cacah = cacah + 1
+wis
+
+yen (umur > 10) lan (jeneng == "Budi") mangkene
+    tulis "Iki Budi sing umure luwih saka 10"
+wis
